@@ -1,0 +1,25 @@
+# Build output
+/build/
+/out/
+/cmake-build-*/
+
+# IDE / editor
+/.vs/
+/.idea/
+/.vscode/
+/.cache/
+*.user
+
+# Tooling
+vcpkg_installed/
+compile_commands.json
+
+# Runtime artifact (Dear ImGui writes window layout here on exit)
+imgui.ini
+
+# OS
+.DS_Store
+Thumbs.db
+
+# The original assignment brief (kept locally, not part of the deliverable build)
+# "CG Assignment.pdf"

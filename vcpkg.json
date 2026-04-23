@@ -1,0 +1,14 @@
+{
+  "name": "helios",
+  "version": "1.0.0",
+  "description": "Helios — Real-Time Solar System Simulation (Computer Graphics, AAU)",
+  "homepage": "https://example.org/helios",
+  "dependencies": [
+    "glfw3",
+    "glm",
+    "assimp",
+    "nlohmann-json",
+    "catch2"
+  ],
+  "builtin-baseline": "REPLACE_WITH_PINNED_COMMIT_SHA"
+}
