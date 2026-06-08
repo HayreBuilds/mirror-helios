@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "name": "Helios Solar System v1",
+    "scale": {
+      "radiusK": 1.0, "radiusExp": 0.4, "sunRadiusCap": 12.0,
+      "orbitK": 30.0, "orbitExp": 0.8,
+      "baseAngularRate": 0.2, "baseSpinRate": 0.05
+    },
+    "background": {
+      "cubemap": ["skybox/px.png", "skybox/nx.png", "skybox/py.png",
+                  "skybox/ny.png", "skybox/pz.png", "skybox/nz.png"]
+    }
+  },
+
+  "camera": {
+    "position": [0, 40, 120], "yaw": -90, "pitch": -15,
+    "fovY": 45, "near": 0.1, "far": 10000, "speed": 40
+  },
+
+  "light": {
+    "position": [0, 0, 0],
+    "color": [1.0, 0.96, 0.88],
+    "intensity": 1.8,
+    "attenuation": { "constant": 1.0, "linear": 0.0007, "quadratic": 0.0000009 }
+  },
+
+  "bodies": [
+    {
+      "name": "Sun",
+      "emissive": true,
+      "radiusKm": 696000, "deriveRadius": true,
+      "texture": "textures/sun.jpg",
+      "material": { "emissiveStrength": 1.8 },
+      "spin": { "rotationDays": 25.4, "axisTiltDeg": 7.25 }
+    },
+    {
+      "name": "Mercury",
+      "radiusKm": 2440, "orbitAU": 0.387, "periodYears": 0.241,
+      "deriveRadius": true, "deriveOrbit": true,
+      "inclinationDeg": 7.0, "phaseDeg": 20,
+      "texture": "textures/mercury.jpg",
+      "material": { "specularStrength": 0.08, "shininess": 8, "ambient": 0.03 },
+      "spin": { "rotationDays": 58.6, "axisTiltDeg": 0.03 }
+    },
+    {
+      "name": "Venus",
+      "radiusKm": 6052, "orbitAU": 0.723, "periodYears": 0.615,
+      "deriveRadius": true, "deriveOrbit": true,
+      "inclinationDeg": 3.4, "phaseDeg": 130,
+      "texture": "textures/venus.jpg",
+      "material": { "specularStrength": 0.1, "shininess": 12, "ambient": 0.04 },
+      "spin": { "rotationDays": -243.0, "axisTiltDeg": 177.4 }
+    },
+    {
+      "name": "Earth",
+      "radiusKm": 6371, "orbitAU": 1.0, "periodYears": 1.0,
+      "deriveRadius": true, "deriveOrbit": true,
+      "inclinationDeg": 0.0, "phaseDeg": 0,
+      "texture": "textures/earth_day.jpg",
+      "material": { "specularStrength": 0.6, "shininess": 64, "ambient": 0.03 },
+      "spin": { "rotationDays": 0.997, "axisTiltDeg": 23.44 },
+      "children": [
+        {
+          "name": "Moon",
+          "radiusKm": 1737, "orbitFromParentSu": 4.0, "periodYears": 0.0748,
+          "deriveRadius": true,
+          "inclinationDeg": 5.1, "phaseDeg": 60,
+          "texture": "textures/moon.jpg",
+          "material": { "specularStrength": 0.05, "shininess": 8, "ambient": 0.03 },
+          "spin": { "rotationDays": 27.3, "axisTiltDeg": 6.68 }
+        },
+        {
+          "name": "Probe",
+          "model": "models/satellite.obj",
+          "radiusSu": 0.32, "orbitFromParentSu": 2.4, "periodYears": 0.03,
+          "inclinationDeg": 28.0, "phaseDeg": 200,
+          "material": { "specularStrength": 0.5, "shininess": 48, "ambient": 0.06 },
+          "spin": { "rotationDays": 0.2, "axisTiltDeg": 0.0 }
+        }
+      ]
+    },
+    {
+      "name": "Mars",
+      "radiusKm": 3390, "orbitAU": 1.524, "periodYears": 1.881,
+      "deriveRadius": true, "deriveOrbit": true,
+      "inclinationDeg": 1.85, "phaseDeg": 220,
+      "texture": "textures/mars.jpg",
+      "material": { "specularStrength": 0.1, "shininess": 12, "ambient": 0.03 },
+      "spin": { "rotationDays": 1.026, "axisTiltDeg": 25.19 }
+    },
+    {
+      "name": "Jupiter",
+      "radiusKm": 69911, "orbitAU": 5.203, "periodYears": 11.86,
+      "deriveRadius": true, "deriveOrbit": true,
+      "inclinationDeg": 1.3, "phaseDeg": 300,
+      "texture": "textures/jupiter.jpg",
+      "material": { "specularStrength": 0.15, "shininess": 20, "ambient": 0.04 },
+      "spin": { "rotationDays": 0.414, "axisTiltDeg": 3.13 }
+    },
+    {
+      "name": "Saturn",
+      "radiusKm": 58232, "orbitAU": 9.537, "periodYears": 29.45,
+      "deriveRadius": true, "deriveOrbit": true,
+      "inclinationDeg": 2.5, "phaseDeg": 75,
+      "texture": "textures/saturn.jpg",
+      "material": { "specularStrength": 0.2, "shininess": 24, "ambient": 0.04 },
+      "spin": { "rotationDays": 0.444, "axisTiltDeg": 26.73 },
+      "ring": { "innerSu": 1.4, "outerSu": 2.6, "texture": "textures/saturn_ring.png" }
+    },
+    {
+      "name": "Uranus",
+      "radiusKm": 25362, "orbitAU": 19.19, "periodYears": 84.02,
+      "deriveRadius": true, "deriveOrbit": true,
+      "inclinationDeg": 0.77, "phaseDeg": 160,
+      "texture": "textures/uranus.jpg",
+      "material": { "specularStrength": 0.15, "shininess": 20, "ambient": 0.04 },
+      "spin": { "rotationDays": -0.718, "axisTiltDeg": 97.77 }
+    },
+    {
+      "name": "Neptune",
+      "radiusKm": 24622, "orbitAU": 30.07, "periodYears": 164.8,
+      "deriveRadius": true, "deriveOrbit": true,
+      "inclinationDeg": 1.77, "phaseDeg": 250,
+      "texture": "textures/neptune.jpg",
+      "material": { "specularStrength": 0.15, "shininess": 20, "ambient": 0.04 },
+      "spin": { "rotationDays": 0.671, "axisTiltDeg": 28.32 }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+# Helios showcase model — a low-poly satellite (FR-10).
+# Authored for this project (public domain); see CREDITS.md.
+# A central bus, two solar-panel wings, and a short antenna mast.
+# Positions only — the OBJ loader derives smooth normals.
+
+# --- central bus (box) ---
+v -0.5 -0.5 -0.7
+v 0.5 -0.5 -0.7
+v 0.5 0.5 -0.7
+v -0.5 0.5 -0.7
+v -0.5 -0.5 0.7
+v 0.5 -0.5 0.7
+v 0.5 0.5 0.7
+v -0.5 0.5 0.7
+
+# --- left solar panel ---
+v -2.6 -0.7 -0.04
+v -0.7 -0.7 -0.04
+v -0.7 0.7 -0.04
+v -2.6 0.7 -0.04
+v -2.6 -0.7 0.04
+v -0.7 -0.7 0.04
+v -0.7 0.7 0.04
+v -2.6 0.7 0.04
+
+# --- right solar panel ---
+v 0.7 -0.7 -0.04
+v 2.6 -0.7 -0.04
+v 2.6 0.7 -0.04
+v 0.7 0.7 -0.04
+v 0.7 -0.7 0.04
+v 2.6 -0.7 0.04
+v 2.6 0.7 0.04
+v 0.7 0.7 0.04
+
+# --- antenna mast ---
+v -0.06 0.5 -0.06
+v 0.06 0.5 -0.06
+v 0.06 1.2 -0.06
+v -0.06 1.2 -0.06
+v -0.06 0.5 0.06
+v 0.06 0.5 0.06
+v 0.06 1.2 0.06
+v -0.06 1.2 0.06
+
+# bus faces
+f 5 6 7 8
+f 1 4 3 2
+f 1 5 8 4
+f 2 3 7 6
+f 4 8 7 3
+f 1 2 6 5
+
+# left panel faces
+f 13 14 15 16
+f 9 12 11 10
+f 9 13 16 12
+f 10 11 15 14
+f 12 16 15 11
+f 9 10 14 13
+
+# right panel faces
+f 21 22 23 24
+f 17 20 19 18
+f 17 21 24 20
+f 18 19 23 22
+f 20 24 23 19
+f 17 18 22 21
+
+# mast faces
+f 29 30 31 32
+f 25 28 27 26
+f 25 29 32 28
+f 26 27 31 30
+f 28 32 31 27
+f 25 26 30 29
